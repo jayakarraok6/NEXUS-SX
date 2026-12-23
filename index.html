@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NEXUS preserves traceable engineering history for better-informed human decisions.">
+  <meta name="theme-color" content="#0a0e13">
+  <title>NEXUS | Engineering Memory Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="NEXUS home"><span class="brand-mark">N</span><span>NEXUS</span></a>
+    <div class="topbar-right"><span class="status-dot"></span><span>ENGINEERING MEMORY INTELLIGENCE</span><span class="version">V1 FINAL CANDIDATE</span></div>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <div class="hero-copy">
+        <p class="eyebrow">ENGINEERING MEMORY INTELLIGENCE</p>
+        <p class="hero-kicker">HISTORY INFORMS. ENGINEERS DECIDE.</p>
+        <h1>Engineering memory<br>that <em>survives time.</em></h1>
+        <p class="intro-copy">Before the next engineering decision, recover the context behind the last one. NEXUS connects today's questions with documented engineering history, original assumptions, observed outcomes, and source evidence.</p>
+        <div class="principles"><span>01 / TRACEABLE SOURCES</span><span>02 / EXPLAINABLE RETRIEVAL</span><span>03 / HUMAN AUTHORITY</span></div>
+        <div class="hero-status"><span class="status-dot"></span> LOCAL MEMORY SYSTEM <b>V1 / RELEASE CANDIDATE</b></div>
+      </div>
+      <div class="network-panel" aria-label="Illustration of connected engineering memory across subsystems">
+        <div class="network-topline"><span>NEXUS / MEMORY NETWORK</span><span>FIG. 001</span></div>
+        <svg class="memory-network" viewBox="0 0 640 410" role="img" aria-labelledby="networkTitle networkDesc">
+          <title id="networkTitle">Connected engineering memory network</title>
+          <desc id="networkDesc">A central memory index connects to navigation, propulsion, software, structures and verification records.</desc>
+          <defs>
+            <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#33414a" stroke-width=".7" opacity=".42"/></pattern>
+            <linearGradient id="lineFade" x1="0" x2="1"><stop stop-color="#b58a45" stop-opacity=".18"/><stop offset="1" stop-color="#b58a45" stop-opacity=".9"/></linearGradient>
+          </defs>
+          <rect width="640" height="410" fill="url(#grid)"/>
+          <g fill="none" stroke="#9aabb0" stroke-width="1.25" opacity=".75">
+            <path d="M320 202 L142 96 L64 96 M320 202 L498 96 L576 96 M320 202 L142 310 L64 310 M320 202 L498 310 L576 310 M320 202 L320 48"/>
+            <path d="M142 96 L142 62 L102 62 M498 96 L498 62 L538 62 M142 310 L142 346 L102 346 M498 310 L498 346 L538 346" stroke-dasharray="4 6" opacity=".55"/>
+          </g>
+          <g fill="#c69a50">
+            <circle cx="142" cy="96" r="4.5"/><circle cx="498" cy="96" r="4.5"/><circle cx="142" cy="310" r="4.5"/><circle cx="498" cy="310" r="4.5"/><circle cx="320" cy="48" r="4.5"/>
+          </g>
+          <g fill="#d9e0dc" font-family="monospace" font-size="10" letter-spacing="1.5">
+            <text x="34" y="82">NAVIGATION</text><text x="34" y="98" fill="#9ba9ad" font-size="8">REFERENCE / 014</text>
+            <text x="468" y="82">PROPULSION</text><text x="468" y="98" fill="#9ba9ad" font-size="8">REFERENCE / 022</text>
+            <text x="34" y="294">SOFTWARE</text><text x="34" y="310" fill="#9ba9ad" font-size="8">REFERENCE / 031</text>
+            <text x="478" y="294">VERIFICATION</text><text x="478" y="310" fill="#9ba9ad" font-size="8">REFERENCE / 008</text>
+            <text x="320" y="28" text-anchor="middle">STRUCTURES</text>
+          </g>
+          <g>
+            <rect x="250" y="158" width="140" height="88" rx="3" fill="#17212a" stroke="#c69a50" stroke-width="1.2"/>
+            <path d="M268 180H372M268 190H340M268 200H360" stroke="#53636b" stroke-width="1"/>
+            <text x="320" y="218" fill="#e9e4d8" font-family="monospace" font-size="13" text-anchor="middle" letter-spacing="2">NEXUS</text>
+            <text x="320" y="233" fill="#c69a50" font-family="monospace" font-size="7" text-anchor="middle" letter-spacing="1.3">MEMORY INDEX</text>
+          </g>
+          <g fill="#c69a50"><rect x="136" y="90" width="12" height="2"/><rect x="492" y="90" width="12" height="2"/><rect x="136" y="304" width="12" height="2"/><rect x="492" y="304" width="12" height="2"/></g>
+          <text x="320" y="386" fill="#7f9094" font-family="monospace" font-size="8" text-anchor="middle" letter-spacing="2">CONNECTED ENGINEERING HISTORY</text>
+        </svg>
+        <div class="network-caption"><span>DECISIONS</span><i></i><span>ASSUMPTIONS</span><i></i><span>OUTCOMES</span><i></i><span>EVIDENCE</span></div>
+      </div>
+    </section>
+
+    <section class="workspace" aria-labelledby="input-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / PROPOSED DECISION</p><h2 id="input-heading">What are you considering?</h2></div>
+        <span class="field-note">Describe the system, proposed change, operating conditions, and evidence.</span>
+      </div>
+      <label class="sr-only" for="decision">Proposed engineering decision</label>
+      <textarea id="decision" rows="5" maxlength="4000" placeholder="Example: We are considering changing a spacecraft propulsion-software interface. One module outputs impulse data in pound-seconds while the navigation model expects newton-seconds. What historical engineering cases involve unit or interface mismatches?"></textarea>
+      <div class="actions">
+        <button id="searchButton" class="primary" type="button">Search engineering memory <span aria-hidden="true">→</span></button>
+        <button id="clearButton" class="secondary" type="button">Clear</button>
+      </div>
+      <p id="status" class="status" role="status">Searches the bundled and locally saved memory records. Text overlap is not engineering relevance.</p>
+    </section>
+
+    <section id="resultsSection" class="results-section" hidden>
+      <div class="results-heading">
+        <div><p class="eyebrow">02 / RETRIEVAL RESULTS</p><h2>Historical context</h2></div>
+        <span id="resultCount" class="result-count"></span>
+      </div>
+      <p class="section-note">Ranked by deterministic text overlap. “Query coverage” means the share of unique query terms found in a record, not a probability or relevance score.</p>
+      <div id="results" class="results" aria-live="polite"></div>
+    </section>
+
+    <section class="library-tools">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 / MEMORY LIBRARY</p><h2>Preserve engineering history</h2></div>
+        <span class="field-note">Your additions stay in this browser unless you export a backup.</span>
+      </div>
+      <div class="library-summary">
+        <div><span class="summary-number" id="bundledCount">0</span><span class="summary-label">BUNDLED RECORDS</span></div>
+        <div><span class="summary-number" id="savedCount">0</span><span class="summary-label">YOUR SAVED RECORDS</span></div>
+        <div><span class="summary-number" id="totalCount">0</span><span class="summary-label">TOTAL AVAILABLE</span></div>
+      </div>
+      <div class="tool-row">
+        <button id="toggleFormButton" class="secondary" type="button">Add a memory</button>
+        <button id="exportButton" class="secondary" type="button">Export saved memories</button>
+        <label class="file-button secondary">Import backup<input id="importInput" type="file" accept=".json,application/json"></label>
+        <button id="clearSavedButton" class="text-button" type="button">Clear saved memories</button>
+      </div>
+      <p id="libraryStatus" class="status" role="status"></p>
+
+      <form id="memoryForm" class="memory-form" hidden>
+        <div class="form-intro"><h3>New engineering memory</h3><p>Only add records traceable to a source. New and imported records remain unverified until reviewed by a qualified reviewer.</p></div>
+        <div class="form-grid">
+          <label>Memory ID<input name="id" required maxlength="40" placeholder="e.g. CASE-004"></label>
+          <label>Engineering system<input name="system" required maxlength="180" placeholder="e.g. Spacecraft navigation software"></label>
+          <label class="wide">Historical decision / condition<textarea name="decision" rows="2" required maxlength="1200"></textarea></label>
+          <label class="wide">Original assumption<textarea name="assumption" rows="2" required maxlength="1200"></textarea></label>
+          <label class="wide">Actual outcome<textarea name="outcome" rows="2" required maxlength="1200"></textarea></label>
+          <label class="wide">Root cause (if established)<textarea name="rootCause" rows="2" maxlength="1200"></textarea></label>
+          <label class="wide">Engineering lesson recorded from the source<textarea name="lesson" rows="2" required maxlength="1200"></textarea></label>
+          <label>Source title<input name="sourceTitle" required maxlength="240" placeholder="Official report title"></label>
+          <label>Issuing organization<input name="organization" required maxlength="160" placeholder="NASA, NTSB, etc."></label>
+          <label>Publication date<input name="publicationDate" maxlength="20" placeholder="YYYY-MM-DD or YYYY"></label>
+          <label>Source URL<input name="sourceUrl" type="url" required placeholder="https://..."></label>
+          <label class="wide">Tags<input name="tags" placeholder="software, interface, units"></label>
+          <label class="wide">Reflection question<input name="question" maxlength="400" placeholder="Which interface assumptions have been independently verified?"></label>
+        </div>
+        <div class="actions"><button class="primary" type="submit">Save memory</button><button id="cancelFormButton" class="secondary" type="button">Cancel</button></div>
+        <p id="saveStatus" class="status" role="status"></p>
+      </form>
+    </section>
+
+    <section class="principle-note">
+      <h2>Engineering principle</h2>
+      <p>Historical decisions are evidence, not rules. A previous failure does not prove a new design will fail. Engineers must assess what changed, inspect the original evidence, and make the final decision.</p>
+    </section>
+
+    <footer><span>NEXUS V1 · LOCAL PROTOTYPE</span><span>Historical evidence supports human judgment. It does not replace it.</span></footer>
+  </main>
+  <script src="memories.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
